@@ -5,7 +5,7 @@ import { DoctorContext } from '../context/DoctorContext'
 import { AdminContext } from '../context/AdminContext'
 
 const Sidebar = () => {
-
+  
   const { dToken } = useContext(DoctorContext)
   const { aToken } = useContext(AdminContext)
 
